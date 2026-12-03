@@ -17,6 +17,8 @@ Collaboration (IVC) brings vaccine code-set authors and other terminology
 experts together to share practical knowledge, examine difficult questions,
 and develop useful technical resources.
 
+[Getting Started](getting-started.md)
+
 [Attend an IVC meeting](meetings.md)
 
 ## A shared technical foundation

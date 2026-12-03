@@ -36,7 +36,7 @@ and should not be read as formal commitments or consensus decisions.
 The training provided an introduction to vaccine code systems and NUVA ahead
 of the summit.
 
-[View the training agenda and presentation](http://localhost:8080/hub/es/agenda?meetingId=109)
+[View the training agenda and presentation](https://informatics.immregistries.org/hub/es/agenda?meetingId=109)
 
 ## International Summit — 9 May 2025
 
@@ -55,7 +55,7 @@ Only sessions supported by the historical record are represented in the
 published agenda. Planned WHO and PAHO sessions for which no delivery evidence
 was found are not presented as delivered.
 
-[View the summit agenda and presentations](http://localhost:8080/hub/es/agenda?meetingId=110)
+[View the summit agenda and presentations](https://informatics.immregistries.org/hub/es/agenda?meetingId=110)
 
 ## A historical record
 
@@ -67,8 +67,6 @@ historical records, not presented as current policy or evergreen guidance.
 
 ## Editorial notes
 
-- **Required before publication:** Replace both localhost agenda links with the
-  production InteropHub URLs assigned during deployment.
 - Do not add attendance counts, photographs, private reports, or undelivered
   sessions without a separate review.
 - Sources: `bordeaux-2025-event.md`, `bordeaux-2025-artifacts.md`, and the

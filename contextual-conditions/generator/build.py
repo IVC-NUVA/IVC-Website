@@ -420,7 +420,7 @@ def build_codesystem(cfg, cs, concepts, canonical, prop_base):
 
 # ---------------------------------------------------------------- HTML
 
-NAV = [("home.html", "Home"), ("nuva.html", "NUVA"), ("resources.html", "Resources"), ("meetings.html", "Meetings"), ("about.html", "About")]
+NAV = [("home.html", "Home"), ("getting-started.html", "Getting Started"), ("nuva.html", "NUVA"), ("resources.html", "Resources"), ("meetings.html", "Meetings"), ("about.html", "About")]
 
 
 def page(title, description, depth, body, eyebrow, h1, lead, crumbs=()):
